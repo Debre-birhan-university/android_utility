@@ -84,7 +84,7 @@ class MainActivity : AppCompatActivity() {
 }
 ```
 
-Step A4. To create a lab: right-click the package → New → Activity → Empty Views Activity. Name it Lab01Activity (layout name activity_lab01). Studio registers it in the manifest. In every new activity, delete the template's enableEdgeToEdge() and ViewCompat.setOnApplyWindowInsetsListener(...) lines and use the code given in the lab instead.
+Step A4. To create a lab: right-click the package → New → Activity → Empty Views Activity. Name it Lab04Activity (layout name activity_lab04). Studio registers it in the manifest. In every new activity, delete the template's enableEdgeToEdge() and ViewCompat.setOnApplyWindowInsetsListener(...) lines and use the code given in the lab instead.
 
 ### Lab 4   SharedPreferences
 
