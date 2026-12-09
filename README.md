@@ -4,11 +4,13 @@ Android development labs using Kotlin
 - file storage (Chapter 6)
 - location and maps (Chapter 7)
 
-**Quick links:** [Read the manual](docs/LAB_MANUAL.md) · [Attribution](ATTRIBUTION.md) · [License](LICENSE.md) · [Report an issue](CONTRIBUTING.md#report-an-issue) · [Contributing](CONTRIBUTING.md)
+**Quick links:** [Student lab manual](docs/LAB_MANUAL.md) · [Instructor guide](docs/INSTRUCTOR_GUIDE.md) · [Attribution](ATTRIBUTION.md) · [License](LICENSE.md) · [Report an issue](CONTRIBUTING.md#report-an-issue) · [Contributing](CONTRIBUTING.md)
 
 ## Start here
 
 Read the [complete lab manual](docs/LAB_MANUAL.md). Each lab includes learning objectives, setup or layout details, implementation steps, checkpoints, and questions for your lab report.
+
+Teaching the material? Use the [compact instructor guide](docs/INSTRUCTOR_GUIDE.md) for demonstration and live-coding prompts, teaching points, and quick checkpoints.
 
 ### Learning path
 
@@ -36,6 +38,7 @@ See [setup and conventions](docs/LAB_MANUAL.md#0-how-to-use-this-manual) before 
 ## Repository contents
 
 - [`docs/LAB_MANUAL.md`](docs/LAB_MANUAL.md)    searchable, GitHub-rendered manual
+- [`docs/INSTRUCTOR_GUIDE.md`](docs/INSTRUCTOR_GUIDE.md) — compact class prompts for demonstrations and live coding
 - `examples/`, `exercise/`, and `Lab/`    existing learning materials and Android projects
 
 The supplied source document contains Labs 1–16, though its introduction refers to 18 labs and appendices. Missing material is not fabricated; see [Attribution](ATTRIBUTION.md) for details.
