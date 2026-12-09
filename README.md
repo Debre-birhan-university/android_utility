@@ -2,9 +2,9 @@
 
 Android development labs using Kotlin
 - file storage (Chapter 6)
-- location and maps (Chapter 7)
+- location and maps (Chapter 7) [ upcomming ] 
 
-**Quick links:** [Student lab manual](docs/LAB_MANUAL.md) · [Instructor guide](docs/INSTRUCTOR_GUIDE.md) · [Attribution](ATTRIBUTION.md) · [License](LICENSE.md) · [Report an issue](CONTRIBUTING.md#report-an-issue) · [Contributing](CONTRIBUTING.md)
+**Quick links:** [Student lab manual](docs/LAB_MANUAL.md) · [Attribution](ATTRIBUTION.md) · [License](LICENSE.md) · [Report an issue](CONTRIBUTING.md#report-an-issue) · [Contributing](CONTRIBUTING.md)
 
 ## Start here
 
